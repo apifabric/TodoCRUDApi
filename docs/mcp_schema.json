@@ -1,0 +1,7 @@
+{
+    "tool_type": "json-api",
+    "schema_version": "1.0",
+    "base_url": "http://localhost:5656/api",
+    "description": "API Logic Project: TodoCRUDApi",
+    "resources": []
+}

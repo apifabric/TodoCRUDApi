@@ -1,0 +1,40 @@
+"graphics": []
+"models":
+- "classname": |-
+    TodoItem
+  "code": "class TodoItem(Base):\n    __tablename__ = 'todo_item'\n    \n    id =\
+    \ Column(Integer, primary_key=True, autoincrement=True)\n    title = Column(String,\
+    \ nullable=False)\n    description = Column(String)\n    due_date = Column(DateTime)\n\
+    \    is_completed = Column(Boolean, default=False)\n    category_id = Column(Integer,\
+    \ ForeignKey('category.id'))"
+  "description": |-
+    Model representing an item in a TODO list
+  "name": |-
+    TodoItem
+"name": |-
+  TodoCRUDApi
+"rules": []
+"test_data": |-
+  Example test data for the models
+"test_data_rows":
+- "code": |-
+    todo_item1 = TodoItem(id=1, title="Groceries", description="Buy milk and eggs", due_date=date(2023, 11, 10), is_completed=False, category_id=1)
+  "test_data_row_variable": |-
+    todo_item1
+- "code": |-
+    todo_item2 = TodoItem(id=2, title="Laundry", description="Do laundry by the weekend", due_date=date(2023, 11, 10), is_completed=False, category_id=2)
+  "test_data_row_variable": |-
+    todo_item2
+- "code": |-
+    todo_item3 = TodoItem(id=3, title="Homework", description="Finish mathematics homework", due_date=date(2023, 11, 12), is_completed=False, category_id=3)
+  "test_data_row_variable": |-
+    todo_item3
+- "code": |-
+    todo_item4 = TodoItem(id=4, title="Car Repair", description="Take car to the mechanic", due_date=date(2023, 11, 15), is_completed=False, category_id=4)
+  "test_data_row_variable": |-
+    todo_item4
+"test_data_sqlite": |-
+  INSERT INTO todo_item (id, title, description, due_date, is_completed, category_id) VALUES (1, 'Groceries', 'Buy milk and eggs', '2023-11-10', 0, 1);
+  INSERT INTO todo_item (id, title, description, due_date, is_completed, category_id) VALUES (2, 'Laundry', 'Do laundry by the weekend', '2023-11-10', 0, 2);
+  INSERT INTO todo_item (id, title, description, due_date, is_completed, category_id) VALUES (3, 'Homework', 'Finish mathematics homework', '2023-11-12', 0, 3);
+  INSERT INTO todo_item (id, title, description, due_date, is_completed, category_id) VALUES (4, 'Car Repair', 'Take car to the mechanic', '2023-11-15', 0, 4);
